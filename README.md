@@ -149,3 +149,6 @@ The `build_prompt()` function in `app.py`:
 | AI | OpenAI GPT-3.5-turbo |
 | Fonts | Plus Jakarta Sans + JetBrains Mono |
 | Deploy | Render (free) |
+
+Here's the Youtubbe link 
+https://youtu.be/40dxRBRlFmc
